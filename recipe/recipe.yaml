@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: pg8000
-  version: "1.31.6"
+  version: "1.31.7"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/${{ name[0] }}/${{ name }}/${{ name }}-${{ version }}.tar.gz
-  sha256: 553b240256d4b2d8f0ad2af28d07df1f9980247f74ac98d2c2b573762ec1ff1b
+  sha256: 48ea744b5f74ca8efc22cbe6e46d49b913ceaf75cf9c9f008ecbfea7fa83eddf
 
 build:
   number: 0
